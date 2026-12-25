@@ -1,7 +1,7 @@
 <h1 align="center">PublicAddressSystemAddon（館内放送外部追加機能）</h1> 
 
 館内放送システムの外部追加機能。<br>
-４３３ｍｈｚ受信モジュール２基搭載
+４３３ｍｈｚ受信モジュール２基搭載。<br>
 受信チャンネルに応じたＭＰ３を再生する
 
 ![デモ動画](images/DEMO.gif)
