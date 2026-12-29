@@ -1,3 +1,6 @@
 **/.history/
 *.kicad_prl
 *.lck
+.micropico
+PASA.code-workspace
+/etr/
