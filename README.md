@@ -19,11 +19,11 @@
 
 ## **使用モジュール**
 
-   DS1302 - RTCモジュール
-   RX480E - ４３３ｍｈｚ受信モジュール
-   SSD1306 - 有機ELディスプレイモジュール
-   TRRS BreakOut - 3.5mm オーディオ ジャック
-   DFPlayer - mp3Player
+  DS1302 - RTCモジュール
+  RX480E - ４３３ｍｈｚ受信モジュール
+  SSD1306 - 有機ELディスプレイモジュール
+  TRRS BreakOut - 3.5mm オーディオ ジャック
+  DFPlayer - mp3Player
 
 ## 作成者 (Author)
 [@kiyo3k](https://github.com)
