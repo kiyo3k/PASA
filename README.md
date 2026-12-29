@@ -11,19 +11,17 @@
 
    Raspberry pi PICO
 
-
 ## **ＰＣＢ基板**
 
    [kicadで設計](./KiCad/) 
 
-
 ## **使用モジュール**
 
-  DS1302 - RTCモジュール
-  RX480E - ４３３ｍｈｚ受信モジュール
-  SSD1306 - 有機ELディスプレイモジュール
-  TRRS BreakOut - 3.5mm オーディオ ジャック
-  DFPlayer - mp3Player
+  DS1302 - RTCモジュール <br>
+  RX480E - ４３３ｍｈｚ受信モジュール <br>
+  SSD1306 - 有機ELディスプレイモジュール <br>
+  TRRS BreakOut - 3.5mm オーディオ ジャック <br>
+  DFPlayerMini - mp3Player <br>
 
 ## 作成者 (Author)
 [@kiyo3k](https://github.com)
