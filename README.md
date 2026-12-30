@@ -4,7 +4,9 @@
 ４３３ｍｈｚ受信モジュール２基搭載。<br>
 受信チャンネルに応じたＭＰ３を再生する
 
-![デモ動画](images/DEMO.gif)
+<a href="http://youtube.com/watch?v=nq8yiG2T7Cg">
+  <img src="http://youtube.com/watch?v=nq8yiG2T7Cg" alt="デモ動画を見る（音声あり）" width="480">
+</a>
 
 
 ## **開発ボード**
