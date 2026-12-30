@@ -23,6 +23,9 @@
   TRRS BreakOut - 3.5mm オーディオ ジャック <br>
   DFPlayerMini - mp3Player <br>
 
+## 参考文献・使用ライブラリ (References)
+[Eivs氏作成のmicropython-ssd1306-oled-1.3-driversを使用　感謝](https://github.com/Eivs/micropython-ssd1306-oled-1.3-drivers/blob/main/ssd1306.py)<br>
+
 ## 作成者 (Author)
 [@kiyo3k](https://github.com)
 <br>
