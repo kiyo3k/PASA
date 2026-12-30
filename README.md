@@ -7,7 +7,8 @@
 <a href="https://www.youtube.com/watch?v=hJfpC8kJHmI">
   <img src="./images/261230122554786.JPG" alt="デモ動画を見る（音声あり）" width="480">
 </a>
-
+<br>
+▲ クリックするとYouTubeで再生されます（音声あり）
 
 ## **開発ボード**
 
