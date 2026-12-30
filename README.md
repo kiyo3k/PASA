@@ -5,7 +5,7 @@
 受信チャンネルに応じたＭＰ３を再生する
 
 <a href="https://www.youtube.com/watch?v=hJfpC8kJHmI">
-  <img src="https://www.youtube.com/watch?v=hJfpC8kJHmI" alt="デモ動画を見る（音声あり）" width="480">
+  <img src="./images/261230122554786.JPG" alt="デモ動画を見る（音声あり）" width="480">
 </a>
 
 
