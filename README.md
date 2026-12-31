@@ -1,8 +1,10 @@
 <h1 align="center">PublicAddressSystemAddon（館内放送外部追加機能）</h1> 
 
-館内放送システムの外部追加機能。<br>
-４３３ｍｈｚ受信モジュール２基搭載。<br>
-受信チャンネルに応じたＭＰ３を再生する
+自作デバイス　館内放送外部追加機能<br>
+４３３ｍｈｚ　ＲＸ４８０Ｅ　２基　８ｃｈ<br>
+館内への情報共有に使用<br>
+ＰＡアンプのラインインへ接続し館内へ受信したチャンネルに応じたＭＰ３を再生<br>
+
 
 <a href="https://www.youtube.com/watch?v=hJfpC8kJHmI">
   <img src="./images/261230122554786.JPG" alt="デモ動画を見る（音声あり）" width="480">
